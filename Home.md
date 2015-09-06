@@ -6,4 +6,4 @@ Welcome to the personalKnowledge wiki!
 
 [关于Mybatis动态赋值的三种方式](https://github.com/Vence/personalKnowledge/wiki/%E5%85%B3%E4%BA%8EMybatis%E5%8A%A8%E6%80%81%E8%B5%8B%E5%80%BC%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F)
 
-[https://github.com/Vence/personalKnowledge/wiki/Github%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5%E5%A4%B1%E8%B4%A5%E9%97%AE%E9%A2%98](https://github.com/Vence/personalKnowledge/wiki/Github%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5%E5%A4%B1%E8%B4%A5%E9%97%AE%E9%A2%98)
+[Github客户端连接失败问题](https://github.com/Vence/personalKnowledge/wiki/Github%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5%E5%A4%B1%E8%B4%A5%E9%97%AE%E9%A2%98)
